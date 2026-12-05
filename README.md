@@ -17,10 +17,13 @@ Scan your bank slips, track your money, and raise a cute monster that evolves wi
 - 💙❤️‍🔥 **วิวัฒนาการตามนิสัยการเงิน**: อยู่ในงบได้สายดีสีฟ้า ใช้เกินงบบ่อยได้สายร้ายดำแดง
 - 🐷 **กระปุกออม** · 🧾 **บิลประจำเดือน** พร้อมเตือน · 📝 **รายงานประจำเดือน** ให้เกรด A–E
 - 🏪 **ร้านค้า**: อาหาร ของแต่งฟาร์ม พื้นหลัง เอฟเฟกต์ (ซากุระ หิมะ ใบไม้ร่วง) และพร็อพใส่ตัว
-- 🎮 มินิเกม · ภารกิจรายสัปดาห์ · 🌐 ไทย / English · 🌙 โหมดมืด
+- 💎 **เพชร** เร่งเวลาฟักไข่ และสุ่ม **หมวกลิมิเต็ดประจำฤดู** ทุกใบมีค่า float 0–1 กำหนดสภาพ สี และเอฟเฟกต์ไฟ (หายากสุดคือไฟน้ำเงิน)
+- 🎮 มินิเกม: เก็บเหรียญ · **XO** · **บิงโก** กับน้อง
+- 🔊 เสียงน้องน่ารักๆ และเพลงคลอเบาๆ ในบ้าน
+- 📜 ภารกิจรายสัปดาห์ · 🌐 ไทย / English · 🌙 โหมดมืด
 
 <p align="center">
-<img src="screens/shop-bg.webp" width="190"> <img src="screens/dressup.webp" width="190"> <img src="screens/stats.webp" width="190"> <img src="screens/dark.webp" width="190">
+<img src="screens/limited.webp" width="190"> <img src="screens/bingo.webp" width="190"> <img src="screens/shop-bg.webp" width="190"> <img src="screens/dressup.webp" width="190"> <img src="screens/stats.webp" width="190"> <img src="screens/dark.webp" width="190">
 </p>
 
 ## ความเป็นส่วนตัว / Privacy
