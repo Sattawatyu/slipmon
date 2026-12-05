@@ -22,7 +22,7 @@
     <h1><img src="icons/icon-192.png" alt="">Slipmon · นโยบายความเป็นส่วนตัว</h1>
     <p class="muted">ปรับปรุงล่าสุด 5 ธันวาคม 2569 · <a href="#en">English below</a></p>
     <h2>สรุปสั้นๆ</h2>
-    <p>Slipmon เป็นแอปจดรายรับรายจ่ายที่ <b>เก็บข้อมูลทั้งหมดไว้ในเครื่องของคุณ</b> เราไม่มีเซิร์ฟเวอร์เก็บข้อมูลของผู้ใช้ และไม่ขายหรือแชร์ข้อมูลให้ใคร</p>
+    <p>Slipmon เป็นแอปจดรายรับรายจ่ายที่ <b>เก็บข้อมูลทั้งหมดไว้ในเครื่องของคุณ</b> เราไม่มีเซิร์ฟเวอร์เก็บข้อมูลการเงินของผู้ใช้ (ยกเว้นห้องเล่นออนไลน์ชั่วคราวที่มีแค่ชื่อและรูปน้อง ดูด้านล่าง) และไม่ขายหรือแชร์ข้อมูลให้ใคร</p>
     <h2>ข้อมูลที่แอปใช้</h2>
     <ul>
       <li><b>รายการรายรับรายจ่าย ข้อมูลมอนสเตอร์ และการตั้งค่า</b> เก็บในเบราว์เซอร์หรือในแอปบนเครื่องคุณ (localStorage / IndexedDB)</li>
@@ -32,6 +32,8 @@
     <h2>Google Drive (ไม่บังคับ)</h2>
     <p>ถ้าคุณกด “สำรองขึ้น Drive” แอปจะขอสิทธิ์ <code>drive.appdata</code> เพื่อบันทึกไฟล์สำรอง <code>slipmon-backup.json</code> ลงในโฟลเดอร์ข้อมูลแอปที่ซ่อนอยู่ใน Google Drive <b>ของคุณเอง</b> แอปมองไม่เห็นและแตะไม่ได้กับไฟล์อื่นใน Drive ของคุณ ข้อมูลส่งตรงจากเครื่องคุณไป Google ไม่ผ่านเซิร์ฟเวอร์ของเรา ยกเลิกสิทธิ์ได้ทุกเมื่อที่ <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a></p>
     <p>การใช้ข้อมูลที่ได้รับจาก Google API เป็นไปตาม <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> รวมถึงข้อกำหนด Limited Use</p>
+    <h2>เล่นออนไลน์กับเพื่อน (ไม่บังคับ)</h2>
+    <p>ถ้าคุณกด “สร้างห้อง” หรือ “เข้าห้อง” ในเกมมอนแลนด์ แอปจะเข้าระบบแบบไม่ระบุตัวตนของ Google Firebase (ไม่ใช้อีเมล ไม่ใช้ชื่อจริง) และส่ง <b>ชื่อน้องมอน รูปน้อง และการเดินในเกม</b> ไปที่ห้องชั่วคราวในฐานข้อมูล Firebase (สิงคโปร์) เพื่อให้ผู้เล่นในห้องเดียวกันเห็น <b>ไม่ส่งข้อมูลรายรับรายจ่ายหรือสลิปใดๆ</b> ห้องถูกลบเมื่อเกมจบหรือเจ้าของห้องออก และบัญชีไม่ระบุตัวตนที่ไม่ได้ใช้นาน 30 วันถูกลบอัตโนมัติ</p>
     <h2>การลบข้อมูล</h2>
     <p>กด “ลบข้อมูลทั้งหมด” ในหน้าตั้งค่า หรือถอนการติดตั้งแอป ข้อมูลในเครื่องจะหายทั้งหมด ไฟล์สำรองใน Drive ลบได้ที่ Google Drive → ตั้งค่า → จัดการแอป</p>
     <h2>ติดต่อ</h2>
@@ -44,6 +46,7 @@
       <li>Transactions, monsters and settings are stored locally (localStorage / IndexedDB).</li>
       <li>Slip images are read with on-device OCR and are never uploaded. Only a small thumbnail is kept.</li>
       <li>The OCR engine (Tesseract.js) is downloaded from cdn.jsdelivr.net. That is a file download only; none of your data is sent.</li>
+      <li><b>Online play (optional):</b> when you create or join a Monster Land room, the app signs in anonymously with Google Firebase (no email, no real name) and sends only your <b>monster's name, picture and game moves</b> to a temporary room in a Firebase database (Singapore) so players in the same room can see them. <b>No income, expense or slip data is sent.</b> Rooms are deleted when the game ends or the host leaves, and unused anonymous accounts are deleted automatically after 30 days.</li>
       <li><b>Google Drive (optional):</b> when you choose “Back up to Drive”, the app asks for the <code>drive.appdata</code> scope and saves <code>slipmon-backup.json</code> in the hidden app-data folder of <b>your own</b> Google Drive. It cannot see or change any other file. Data goes straight from your device to Google. You can revoke access at any time at myaccount.google.com/permissions.</li>
       <li>Slipmon's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
       <li>Delete everything with “Delete all data” in Settings or by uninstalling. Contact: slipmon.monster@gmail.com</li>
